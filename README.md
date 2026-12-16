@@ -19,3 +19,10 @@ hourly Arbitration nodes, 2025-01-01 .. 2035-12-31 (UTC).
 - All times are UTC. Daily tables use the UTC day; the hourly table uses hour-start timestamps.
 - Node keys are the game's internal identifiers (`SolNode14`, `ClanNode23`, `TauNode125`, ...).
 - Publication rules are in [GUIDELINES.md](GUIDELINES.md).
+
+## License
+
+The repository's own files and presentation are MIT licensed — see [LICENSE](LICENSE).
+Warframe game data, names, artwork, and related trademarks remain the property of
+Digital Extremes Ltd. and are not covered by that license — see [NOTICE.md](NOTICE.md).
+
